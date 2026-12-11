@@ -70,6 +70,8 @@ def main():
             seen.append(a["id"])
             print(f"[OK] {a['source']}: {a['title'][:40]}...")
             time.sleep(1.5)
+        else:
+            print(f"[ERR TG] {r.status_code} {r.text}")
     save_seen(seen)
 
 if __name__ == "__main__":
