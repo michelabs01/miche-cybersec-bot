@@ -33,5 +33,15 @@
     "cat": "NEWS",
     "name": "BleepingComputer",
     "url": "https://www.bleepingcomputer.com/feed/"
+  },
+  {
+    "cat": "CVE",
+    "name": "CSIRT Italia (Telegram)",
+    "url": "telegram://CSIRT_italia"
+  },
+  {
+    "cat": "NEWS",
+    "name": "The Hacker News (Telegram)",
+    "url": "telegram://thehackernews"
   }
 ]
