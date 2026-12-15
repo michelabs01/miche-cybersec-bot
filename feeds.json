@@ -1,8 +1,8 @@
 [
   {
     "cat": "CVE",
-    "name": "CSIRT Italia (ACN)",
-    "url": "https://www.csirt.gov.it/data/indexer/feed.xml"
+    "name": "CSIRT Italia (Telegram)",
+    "url": "telegram://CSIRT_italia"
   },
   {
     "cat": "CVE",
@@ -12,12 +12,12 @@
   {
     "cat": "CVE",
     "name": "Packet Storm Exploits",
-    "url": "https://rss.packetstormsecurity.com/files/tags/exploit/"
+    "url": "https://news.google.com/rss/search?q=%22Packet%20Storm%22%20exploit&hl=en-US&gl=US&ceid=US:en"
   },
   {
     "cat": "NEWS",
     "name": "Red Hot Cyber",
-    "url": "https://www.redhotcyber.com/feed/"
+    "url": "https://news.google.com/rss/search?q=%22Red%20Hot%20Cyber%22&hl=it&gl=IT&ceid=IT:it"
   },
   {
     "cat": "NEWS",
@@ -31,17 +31,12 @@
   },
   {
     "cat": "NEWS",
-    "name": "BleepingComputer",
-    "url": "https://www.bleepingcomputer.com/feed/"
-  },
-  {
-    "cat": "CVE",
-    "name": "CSIRT Italia (Telegram)",
-    "url": "telegram://CSIRT_italia"
+    "name": "The Hacker News (Telegram)",
+    "url": "telegram://thehackernews"
   },
   {
     "cat": "NEWS",
-    "name": "The Hacker News (Telegram)",
-    "url": "telegram://thehackernews"
+    "name": "BleepingComputer",
+    "url": "https://news.google.com/rss/search?q=%22BleepingComputer%22&hl=en-US&gl=US&ceid=US:en"
   }
 ]
